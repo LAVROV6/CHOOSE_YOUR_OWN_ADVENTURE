@@ -3,3 +3,6 @@
 __pycache__/
 *.py[oc]
 node_modules/
+CLAUDE.md
+claude.md
+CLAUDE.local.md
